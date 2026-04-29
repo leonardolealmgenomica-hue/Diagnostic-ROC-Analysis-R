@@ -1,0 +1,24 @@
+# R metadata
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Rapp.history
+
+# Temporary files
+*.RDataTmp
+__pycache__/
+
+# Documentation and presentations
+*.pptx
+*.docx
+*.pdf
+
+# Images
+*.tiff
+*.jpg
+*.jpeg
+
+# OS files
+.DS_Store
+Thumbs.db
